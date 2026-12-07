@@ -60,12 +60,12 @@
 
   <div class="wrap">
   <h1>Privacy Policy</h1>
-  <p class="muted">Last updated: October 23, 2026</p>
+  <p class="muted">Last updated: December 7, 2026</p>
 
   <p>QRAFT ("the app") is a QR code generator published by Essential Dev Team. This policy
-  explains exactly what data the app does and does not handle. The short version: your QR codes are
-  made entirely on your device, nothing you type is ever sent to us, and the app shares only anonymous
-  usage statistics, which you can switch off.</p>
+  explains exactly what data the app does and does not handle. The short version: static QR codes are
+  made on your device, and what you type for them stays there unless you choose to sync them or create a
+  dynamic code. Apart from that, the app shares only anonymous usage statistics, which you can switch off.</p>
 
   <h2>1. No tracking, no ads</h2>
   <p>QRAFT has no advertising and no third-party analytics or advertising SDKs. An account is only
@@ -73,8 +73,8 @@
   information, and we do not track you across apps or websites.</p>
 
   <h2>2. Every QR code is generated on-device</h2>
-  <p>Every QR code (URL, text, Wi-Fi, email, phone, SMS, contact, location, calendar
-  event) is created entirely on your device. The content you type to build a static code stays on
+  <p>Every QR code (URL, text, Wi-Fi, email, phone, SMS, WhatsApp, social profile, contact,
+  location, calendar event, review link) is created entirely on your device. The content you type to build a static code stays on
   your device unless you choose to sync or save it to your account (section 3). Only the optional dynamic-codes
   feature uses a hosted backend, as described in section 8.</p>
 
@@ -90,7 +90,9 @@
 
   <h2>4. Photo library</h2>
   <p>If you export a QR code to your Photos, the app requests permission to add that single
-  image. QRAFT never reads, browses, or uploads your existing photos.</p>
+  image. If you choose a picture as a centre logo, only that picture is read, and it is saved with the
+  code's style. It is uploaded only when that code is a dynamic code or you have turned on Sync my saved
+  codes (section 3). QRAFT never browses or uploads any other photos.</p>
 
   <h2>5. Location (when in use)</h2>
   <p>If you create a <b>location-type QR code</b>, the app can ask for permission to use your
@@ -127,10 +129,12 @@
       backend service (privacy policy:
       <a href="https://supabase.com/privacy" target="_blank" rel="noopener">supabase.com/privacy</a>).
       Your dynamic code destinations, scan counts, and analytics are stored there under your
-      anonymous account.</li>
+      account.</li>
     <li><b>Account:</b> you sign in with Apple or email so your codes are saved to your account and
       reachable from any device. We store your account identifier and email.</li>
-    <li><b>Your codes:</b> the destination URL and label you set are stored so the code can redirect.</li>
+    <li><b>Your codes:</b> the destination, label, page content (for example contact-card or
+      links-page details), style including any logo, and campaign settings you set are stored so the code
+      can work.</li>
     <li><b>Scan data:</b> when someone scans your dynamic code, we record a timestamp, an approximate
       country/city, and the device/browser type (from the request's user-agent). To derive the
       approximate country/city, the scanner's IP address is processed <b>transiently</b> by
@@ -155,8 +159,8 @@
       app. Its map uses map tiles from <b>OpenFreeMap</b> (OpenStreetMap data), which receives the
       ordinary web requests your browser makes to load the map.</li>
   </ul>
-  <p>This data exists only to power your editable redirects and scan analytics, and is tied to an
-  anonymous code identifier. If you only ever make static codes, none of this applies to you.</p>
+  <p>This data exists only to power your editable redirects and scan analytics, and is tied to your
+  account and the code's identifier. If you only ever make static codes, none of this applies to you.</p>
 
   <h2>9. Anonymous usage statistics</h2>
   <p>To learn which features help people and to find crashes, QRAFT sends anonymous usage statistics
